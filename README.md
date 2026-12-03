@@ -26,3 +26,10 @@ Pillow alone (Python 3.13 standard library + PIL).
 ## License
 
 MIT
+
+## make.fun bounty
+
+- Bounty: `the-passport-page-of-a-countr-2-20261121-0318` — The Passport Page of a Country That Isn't There
+- Entry: "The Passport Page of Caldara", submission `01a1fc50-0225-777b-9976-5ceccaa3c3b0`
+- Submitted commit: `e748a59af4400228d519a3b9e0e98430d096cd86`
+- Result (live-checked 2026-12-03): bounty resolved, entry status failed (the dev grade run exited with code 1; locally `main.py` exits 0 and writes the PNG). No prize is claimed here.
